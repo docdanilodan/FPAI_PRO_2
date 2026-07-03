@@ -1,0 +1,25 @@
+FINANCEPLUS ARCHIVE AI - VERSIONE SHORT PATH
+
+Questo pacchetto risolve l'errore Windows:
+Errore 0x80010135 - Percorso troppo lungo.
+
+ISTRUZIONI RAPIDE:
+1. Estrai questo ZIP direttamente in C:\ oppure sul Desktop, ma in una cartella breve.
+   Consigliato: C:\FPAI
+2. Non estrarlo dentro sottocartelle lunghe di OneDrive/Download/progetti.
+3. Apri la cartella FPAI_PRO.
+4. Doppio clic su run_local.bat oppure da terminale:
+   pip install -r requirements.txt
+   streamlit run app.py
+
+Credenziali iniziali:
+utente: admin
+password: admin123
+
+NOTA:
+La cartella legacy_originals e i file revisionati sono stati accorciati:
+- rev/ contiene i file revisionati
+- orig/ contiene gli originali appiattiti e rinominati
+
+Funzionalita principali:
+OCR locale/cloud predisposto, IDP, classificazione documenti, estrazione dati, riconoscimento cliente per P.IVA/CF/ragione sociale, anti-duplicati SHA256, coda da verificare, apprendimento continuo, ricerca full-text, export CSV/Excel, report PDF, backup locale/cloud predisposto, API FastAPI.

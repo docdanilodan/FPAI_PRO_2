@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-07-03T02:57:41.017417",
+  "project": "FinancePlus_Archive_AI_IDP_Streamlit_PRO",
+  "version": "2.0.0",
+  "features": [
+    "Streamlit dashboard",
+    "OCR locale Tesseract",
+    "OCR/HTR cloud adapters predisposti",
+    "IDP classification and metadata extraction",
+    "client recognition priority by PIVA/ragione_sociale",
+    "automatic foldering by client/month/document type",
+    "SQLite database",
+    "SHA256 duplicate control",
+    "unrecognized queue with continuous learning from corrections",
+    "PDF report",
+    "CSV/Excel export",
+    "user permissions",
+    "local/cloud backup hooks",
+    "FastAPI integration"
+  ],
+  "uploaded_files_integrated": [
+    "FinancePlus_Mail_Downloader_v12_IA_UNICO.py",
+    "FinancePlus_Archive_AI_Streamlit_GitHub.zip",
+    "FinancePlus_Mail_Downloader_v13_SUPER_UNICO.zip",
+    "financeplus_document_intelligence_pro.py",
+    "FinancePlus_TOP_UNICO_MAIL_CATALOGATORE.py"
+  ]
+}
